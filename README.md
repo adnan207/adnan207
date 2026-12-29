@@ -1,6 +1,6 @@
 <div align="center">
 
-# Adnan
+# Adnan Syarif D.
 
 ### IT Student · Systems · Database Management
 
@@ -23,7 +23,7 @@ I’m an IT student interested in the systems that keep technology running and t
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adnan207&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="165" alt="GitHub profile statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adnan207&theme=github" height="200" alt="GitHub profile statistics" />
 </p>
 
 ## Find me
@@ -31,12 +31,12 @@ I’m an IT student interested in the systems that keep technology running and t
 - GitHub: [@adnan207](https://github.com/adnan207)
 - Repositories: [Browse my projects](https://github.com/adnan207?tab=repositories)
 
-## Contribution maze
+## Contributions
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adnan207/adnan207/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adnan207/adnan207/output/pacman-contribution-graph.svg">
-    <img alt="Pac-Man animation of my GitHub contribution graph" src="https://raw.githubusercontent.com/adnan207/adnan207/output/pacman-contribution-graph.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adnan207/adnan207/output/pacman-contribution-graph-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adnan207/adnan207/output/pacman-contribution-graph.svg?v=2">
+    <img alt="Pac-Man animation of my GitHub contribution graph" src="https://raw.githubusercontent.com/adnan207/adnan207/output/pacman-contribution-graph.svg?v=2">
   </picture>
 </p>
